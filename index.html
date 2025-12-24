@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="description" content="Portfolio — Desiree | Web Developer" />
+  <title>desiree — Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="theme-modern"> <!-- default theme; change class to theme-corporate, theme-dark, theme-colorful, theme-dev, theme-pastel, theme-custom -->
+
+  <!-- ACCESSIBLE SKIP LINK -->
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- HEADER / NAV -->
+  <header class="site-header" role="banner">
+    <div class="container header-inner">
+      <div class="brand">
+        <a href="#home" class="logo" aria-label="Home">
+          <!-- Logo: text or replace with image -->
+          <strong>Desiree</strong>
+        </a>
+      </div>
+
+      <nav class="site-nav" role="navigation" aria-label="Main navigation">
+        <button id="menu-toggle" aria-expanded="false" aria-controls="primary-menu" class="menu-btn">
+          <span class="sr-only">Toggle menu</span>
+          ☰
+        </button>
+
+        <ul id="primary-menu" class="nav-list">
+          <li><a href="#home" class="nav-link">Home</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-controls">
+        <div class="theme-picker" aria-hidden="false" title="Choose theme">
+          <button class="theme-btn" data-theme="theme-modern" aria-label="Modern">M</button>
+          <button class="theme-btn" data-theme="theme-corporate" aria-label="Corporate">C</button>
+          <button class="theme-btn" data-theme="theme-dark" aria-label="Dark">D</button>
+          <button class="theme-btn" data-theme="theme-colorful" aria-label="Colorful">🎨</button>
+          <button class="theme-btn" data-theme="theme-dev" aria-label="Developer">DEV</button>
+          <button class="theme-btn" data-theme="theme-pastel" aria-label="Pastel">P</button>
+          <button class="theme-btn custom" data-theme="theme-custom" aria-label="Custom">⚙️</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO / HOME -->
+    <section id="home" class="hero" aria-label="Home">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <h1>Hi — I'm <span class="accent">Desiree M. Manlapaz</span></h1>
+          <p class="lead">Front-end Developer • UI/UX Enthusiast • Problem Solver</p>
+          <p class="intro">
+            I build responsive, accessible, and maintainable web experiences. I focus on performance,
+            clean design, and pragmatic front-end architecture.
+          </p>
+
+          <div class="hero-ctas">
+            <a class="btn primary" href="#projects">View Projects</a>
+            <a class="btn ghost" href="#contact">Hire Me</a>
+            <a class="btn link" href="/assets/resume.pdf" download>Download Resume</a>
+          </div>
+
+          <ul class="hero-tags" aria-hidden="true">
+            <li>HTML</li><li>CSS</li><li>JavaScript</li><li>React</li><li>Git</li>
+          </ul>
+        </div>
+
+        <figure class="hero-media" aria-hidden="false">
+          <img src="2507dd2e-84c7-467f-87bb-1708de606fed (3).jpg" alt="Portrait of Your Name" width="360" height="360" />
+        </figure>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section" aria-label="Projects">
+      <div class="container">
+        <h2 class="section-title">Selected Projects</h2>
+
+        <div class="projects-grid" aria-live="polite">
+          <!-- PROJECT CARD 1 -->
+          <article class="card project-card">
+            <img class="project-img" src="project1.jpg" alt="Screenshot of Project 1" />
+            <div class="card-body">
+              <h3>Blog website</h3>
+              <p class="muted">Shows content structure and clean design skills.</p>
+              <p class="tech">Tech: HTML • CSS • JavaScript</p>
+              <div class="card-actions">
+                <a href="#" target="_blank" rel="noopener" class="btn-sm">Live Demo</a>
+                <a href="#" target="_blank" rel="noopener" class="btn-sm outline">GitHub</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- PROJECT CARD 2 -->
+          <article class="card project-card">
+            <img class="project-img" src="project2.jpg" alt="Screenshot of Project 2" />
+            <div class="card-body">
+              <h3>E-commerce website</h3>
+              <p class="muted">It shows real world application and usability.</p>
+              <p class="tech">Tech: React • Tailwind • Vite</p>
+              <div class="card-actions">
+                <a href="#" target="_blank" rel="noopener" class="btn-sm">Live Demo</a>
+                <a href="#" target="_blank" rel="noopener" class="btn-sm outline">GitHub</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- PROJECT CARD 3 -->
+          <article class="card project-card">
+            <img class="project-img" src="project3.jpg" alt="Screenshot of Project 3" />
+            <div class="card-body">
+              <h3>Quiz or Online Exam Website</h3>
+              <p class="muted">Interactive and perfect for school project.</p>
+              <p class="tech">Tech: Node.js • Express • MongoDB</p>
+              <div class="card-actions">
+                <a href="#" target="_blank" rel="noopener" class="btn-sm">Live Demo</a>
+                <a href="#" target="_blank" rel="noopener" class="btn-sm outline">GitHub</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section" aria-label="Skills">
+      <div class="container">
+        <h2 class="section-title">Skills & Tools</h2>
+
+        <div class="skills-grid">
+          <div class="skills-left">
+            <h3>Technical Skills</h3>
+
+            <ul class="skill-list">
+              <li>
+                <div class="skill-info">
+                  <span>HTML & CSS</span><span class="percentage">95%</span>
+                </div>
+                <div class="bar">
+                  <div class="bar-fill" style="width:95%"></div>
+                </div>
+              </li>
+
+              <li>
+                <div class="skill-info">
+                  <span>JavaScript</span><span class="percentage">80%</span>
+                </div>
+                <div class="bar">
+                  <div class="bar-fill" style="width:80%"></div>
+                </div>
+              </li>
+
+              <li>
+                <div class="skill-info">
+                  <span>React</span><span class="percentage">75%</span>
+                </div>
+                <div class="bar">
+                  <div class="bar-fill" style="width:75%"></div>
+                </div>
+              </li>
+
+              <li>
+                <div class="skill-info">
+                  <span>UI/UX</span><span class="percentage">70%</span>
+                </div>
+                <div class="bar">
+                  <div class="bar-fill" style="width:70%"></div>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <div class="skills-right">
+            <h3>Skill Visuals</h3>
+
+            <div class="circles">
+              <div class="circle" data-percent="90" aria-hidden="true">
+                <svg viewBox="0 0 36 36">
+                  <path class="bg" d="M18 2.0845a15.9155 15.9155 0 1 0 0 31.831 15.9155 15.9155 0 1 0 0-31.831"/>
+                  <path class="progress" stroke-dasharray="90,100" d="M18 2.0845a15.9155 15.9155 0 1 0 0 31.831 15.9155 15.9155 0 1 0 0-31.831"/>
+                  <text x="18" y="20.35" class="percent">90%</text>
+                </svg>
+                <div class="label">CSS</div>
+              </div>
+
+              <div class="circle" data-percent="80" aria-hidden="true">
+                <svg viewBox="0 0 36 36">
+                  <path class="bg" d="M18 2.0845a15.9155 15.9155 0 1 0 0 31.831 15.9155 15.9155 0 1 0 0-31.831"/>
+                  <path class="progress" stroke-dasharray="80,100" d="M18 2.0845a15.9155 15.9155 0 1 0 0 31.831 15.9155 15.9155 0 1 0 0-31.831"/>
+                  <text x="18" y="20.35" class="percent">80%</text>
+                </svg>
+                <div class="label">JavaScript</div>
+              </div>
+
+              <div class="circle" data-percent="70" aria-hidden="true">
+                <svg viewBox="0 0 36 36">
+                  <path class="bg" d="M18 2.0845a15.9155 15.9155 0 1 0 0 31.831 15.9155 15.9155 0 1 0 0-31.831"/>
+                  <path class="progress" stroke-dasharray="70,100" d="M18 2.0845a15.9155 15.9155 0 1 0 0 31.831 15.9155 15.9155 0 1 0 0-31.831"/>
+                  <text x="18" y="20.35" class="percent">70%</text>
+                </svg>
+                <div class="label">React</div>
+              </div>
+            </div>
+
+            <h4 class="soft">Soft skills</h4>
+            <ul class="soft-skills">
+              <li>Collaboration</li>
+              <li>Communication</li>
+              <li>Problem Solving</li>
+              <li>Time Management</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section" aria-label="About">
+      <div class="container about-grid">
+        <div class="about-text">
+          <h2 class="section-title">About Me</h2>
+          <p>
+            I’m a passionate front-end developer with a focus on accessible, responsive UI. I enjoy
+            collaborating with designers and backend engineers to ship polished products.
+          </p>
+
+          <ul class="about-list">
+            <li><strong>Experience:</strong> 2+ years building web apps</li>
+            <li><strong>Location:</strong> Philippines</li>
+            <li><strong>Education:</strong> BS Computer Science </li>
+          </ul>
+
+          <div class="about-ctas">
+            <a class="btn primary" href="#contact">Work with me</a>
+            <a class="btn ghost" href="/assets/resume.pdf" download>Resume</a>
+          </div>
+        </div>
+
+        <aside class="about-aside" aria-label="Quick facts">
+          <div class="card small">
+            <h3>Contact</h3>
+            <p>menozadesiree2@gamil.com</p>
+            <p>+63 9055025271 </p>
+            <p><a href="#" target="_blank" rel="noopener">LinkedIn</a> • <a href="#" rel="noopener">GitHub</a></p>
+          </div>
+
+          <div class="card small">
+            <h3>Languages</h3>
+            <p>English • Bisaya • Filipino</p>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section" aria-label="Contact">
+      <div class="container">
+        <h2 class="section-title">Get in touch</h2>
+
+        <div class="contact-grid">
+          <form id="contact-form" class="contact-form" novalidate>
+            <label>
+              <span class="label">Name</span>
+              <input type="text" name="name" required />
+            </label>
+
+            <label>
+              <span class="label">Email</span>
+              <input type="email" name="email" required />
+            </label>
+
+            <label>
+              <span class="label">Message</span>
+              <textarea name="message" rows="6" required></textarea>
+            </label>
+
+            <div class="form-actions">
+              <button type="submit" class="btn primary">Send Message</button>
+              <button type="reset" class="btn ghost">Reset</button>
+            </div>
+
+            <div id="form-status" role="status" aria-live="polite"></div>
+          </form>
+
+          <div class="contact-card card">
+            <h3>Contact Info</h3>
+            <p>Email: <a href="mailto:yourname@example.com">menozadesiree2@gmail.com</a></p>
+            <p>Location: Butuan City, Philippines</p>
+            <p>Social: <a href="#">LinkedIn</a> • <a href="#">GitHub</a> • <a href="#">Twitter</a></p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Desiree Manlapaz — Built with care.</p>
+      <p class="muted">Made with HTML, CSS &amp; a little JavaScript.</p>
+    </div>
+  </footer>
+
+  <script>
+    // Small JS: menu toggle, smooth active nav, theme picker, form demo
+    (function () {
+      const body = document.body;
+      const menuBtn = document.getElementById('menu-toggle');
+      const menu = document.getElementById('primary-menu');
+      const navLinks = document.querySelectorAll('.nav-link');
+      const themeButtons = document.querySelectorAll('.theme-btn');
+      const yearEl = document.getElementById('year');
+      const form = document.getElementById('contact-form');
+      const formStatus = document.getElementById('form-status');
+
+      // Set year
+      yearEl.textContent = new Date().getFullYear();
+
+      // Menu toggle for small screens
+      menuBtn.addEventListener('click', () => {
+        const expanded = menuBtn.getAttribute('aria-expanded') === 'true';
+        menuBtn.setAttribute('aria-expanded', String(!expanded));
+        menu.classList.toggle('open');
+      });
+
+      // Smooth scroll & active link highlighting
+      function onScroll() {
+        const sections = document.querySelectorAll('main section[id]');
+        const scrollY = window.pageYOffset;
+        sections.forEach(sec => {
+          const top = sec.offsetTop - 90;
+          const height = sec.offsetHeight;
+          const id = sec.getAttribute('id');
+          if (scrollY >= top && scrollY < top + height) {
+            document.querySelectorAll('.nav-link').forEach(a => a.classList.remove('active'));
+            const activeLink = document.querySelector('.nav-link[href="#' + id + '"]');
+            if (activeLink) activeLink.classList.add('active');
+          }
+        });
+      }
+      window.addEventListener('scroll', onScroll);
+      onScroll();
+
+      // Theme picker
+      themeButtons.forEach(btn => {
+        btn.addEventListener('click', () => {
+          const t = btn.dataset.theme;
+          body.classList.remove('theme-modern','theme-corporate','theme-dark','theme-colorful','theme-dev','theme-pastel','theme-custom');
+          body.classList.add(t);
+          // store preference
+          localStorage.setItem('preferredTheme', t);
+        });
+      });
+      // Load stored theme
+      const savedTheme = localStorage.getItem('preferredTheme');
+      if (savedTheme) body.classList.add(savedTheme);
+
+      // Contact form (demo: no backend) - simple validation + success message
+      form.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const formData = new FormData(form);
+        const name = formData.get('name').trim();
+        const email = formData.get('email').trim();
+        const message = formData.get('message').trim();
+        if (!name || !email || !message) {
+          formStatus.textContent = 'Please complete all fields.';
+          formStatus.className = 'form-error';
+          return;
+        }
+        // pretend to send...
+        formStatus.textContent = 'Thanks, your message was sent (demo).';
+        formStatus.className = 'form-success';
+        form.reset();
+      });
+
+      // Animate SVG circles (reads data-percent)
+      document.querySelectorAll('.circle').forEach(c => {
+        const percent = Number(c.dataset.percent) || 0;
+        const progress = c.querySelector('.progress');
+        const dash = percent + ',100';
+        if (progress) progress.setAttribute('stroke-dasharray', dash);
+        const text = c.querySelector('.percent');
+        if (text) text.textContent = percent + '%';
+      });
+    })();
+  </script>
+</body>
+</html>
